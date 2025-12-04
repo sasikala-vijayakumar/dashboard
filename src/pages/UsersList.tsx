@@ -70,7 +70,7 @@ export const UsersList = () => {
           <Grid item xs={12} sm={6} md={4} key={user.id}>
             <UserCard
               user={user}
-              onClick={() => navigate(`/user/${user.id}`)}
+              onClick={() => navigate(`/dashboard/user/${user.id}`)}
             />
           </Grid>
         ))}

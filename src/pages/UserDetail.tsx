@@ -160,7 +160,7 @@ export const UserDetail = () => {
       <Box sx={{ mb: 4 }}>
         <Button
           startIcon={<ArrowBackIcon />}
-          onClick={() => navigate('/')}
+          onClick={() => navigate('/dashboard')}
           sx={{ mb: 2 }}
         >
           Back to Users
@@ -182,9 +182,9 @@ export const UserDetail = () => {
             </Typography>
             <Typography>
               <strong>Website:</strong>{' '}
-              <a href={`https://${user.website}`} target="_blank" rel="noopener noreferrer">
+              <Box component="a" href={`https://${user.website}`} target="_blank" rel="noopener noreferrer" sx={{ color: 'primary.main', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>
                 {user.website}
-              </a>
+              </Box>
             </Typography>
             <Typography>
               <strong>Company:</strong> {user.company.name}
