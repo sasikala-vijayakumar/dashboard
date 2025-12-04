@@ -1,0 +1,86 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "Understanding Generative AI: How It’s Transforming Everyday Applications",
+    "body": "Generative AI tools like ChatGPT and Gemini are reshaping industries by automating content creation, coding assistance, analytics, and customer support. This article explores real-world use cases, ethical concerns, and how businesses can adopt these models effectively."
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "Why Edge Computing Is Becoming Essential for Modern Businesses",
+    "body": "With increasing IoT adoption, processing data closer to the source helps reduce latency and improve security. Edge computing enables real-time decision-making in sectors like healthcare, automotive, and smart cities."
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "A Beginner’s Guide to Building Secure APIs Using FastAPI",
+    "body": "FastAPI has become a preferred backend framework because of its speed and intuitive design. Learn how to structure your API, add authentication, handle validations, and integrate with modern authentication tools."
+  },
+  {
+    "userId": 2,
+    "id": 10,
+    "title": "Top 5 Cloud Migration Mistakes and How to Avoid Them",
+    "body": "Cloud adoption increases flexibility but can lead to cost overruns and performance issues without proper planning. This article highlights common migration pitfalls and strategies for smooth transitions using AWS, GCP, or Azure."
+  },
+  {
+    "userId": 2,
+    "id": 11,
+    "title": "Cybersecurity in 2025: Trends, Threats, and Best Practices",
+    "body": "With rising ransomware and data breach incidents, understanding modern cybersecurity trends is essential. Learn about zero-trust security, AI-driven attacks, and techniques to safeguard digital environments."
+  },
+  {
+    "userId": 2,
+    "id": 12,
+    "title": "Mastering DevOps: Automating Workflows With CI/CD Pipelines",
+    "body": "DevOps bridges the gap between development and operations through automation, monitoring, and collaboration. This article covers setting up CI/CD pipelines using GitHub Actions, Docker, and Kubernetes."
+  },
+  {
+    "userId": 3,
+    "id": 20,
+    "title": "Building Scalable React Applications With Redux Toolkit",
+    "body": "Redux Toolkit simplifies state management with powerful reducers, slices, and middleware support. Learn best practices to structure large React applications and optimize performance."
+  },
+  {
+    "userId": 3,
+    "id": 21,
+    "title": "How Kotlin Multiplatform Is Changing Cross-Platform Development",
+    "body": "Kotlin Multiplatform Mobile (KMM) enables developers to share code across Android and iOS while retaining native UI. Explore how teams can cut development time and maintain platform-specific performance."
+  },
+  {
+    "userId": 3,
+    "id": 22,
+    "title": "Exploring PostgreSQL Performance Optimization Techniques",
+    "body": "PostgreSQL remains a top choice for scalable databases. This guide explains indexing strategies, query optimization, partitioning, and connection pooling for faster performance."
+  },
+  {
+    "userId": 4,
+    "id": 30,
+    "title": "Introduction to Microservices Architecture With Node.js",
+    "body": "Microservices allow teams to build scalable, independent services. Using Node.js, this article explains design patterns, communication methods, and deployment strategies using Docker and Kubernetes."
+  },
+  {
+    "userId": 4,
+    "id": 31,
+    "title": "Understanding Serverless Computing With AWS Lambda",
+    "body": "Serverless architecture removes the need to manage infrastructure. Learn how AWS Lambda works, when to use it, and how it reduces costs while increasing flexibility in modern applications."
+  },
+  {
+    "userId": 4,
+    "id": 32,
+    "title": "Mastering TypeScript for Enterprise-Level Applications",
+    "body": "TypeScript improves JavaScript reliability with type safety and better tooling. This article covers advanced patterns, interfaces, generics, and real-world examples from enterprise systems."
+  },
+  {
+    "userId": 5,
+    "id": 40,
+    "title": "Building Automation Scripts With Python: A Practical Guide",
+    "body": "Python’s simplicity makes it perfect for automating tasks like data scraping, sending emails, file management, and backend workflows. Explore step-by-step examples and best practices."
+  },
+  {
+    "userId": 5,
+    "id": 41,
+    "title": "The Rise of AI-Powered Analytics in 2025",
+    "body": "Organizations now rely on AI-driven dashboards to make data-based decisions. Learn how predictive analytics, NLP reports, and automated insights are transforming business intelligence."
+  }
+]

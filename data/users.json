@@ -1,0 +1,192 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "username": "aarav_s",
+    "email": "aarav.sharma@example.in",
+    "address": {
+      "street": "MG Road",
+      "suite": "Flat 12B",
+      "city": "Bengaluru",
+      "zipcode": "560001"
+    },
+    "phone": "+91-98450-11223",
+    "website": "aaravsharma.in",
+    "company": {
+      "name": "Sharma Innovations Pvt Ltd",
+      "catchPhrase": "AI-powered solutions for a digital India",
+      "bs": "transform enterprise workflows with automation"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Meera Raghavan",
+    "username": "meera_r",
+    "email": "meera.raghavan@example.in",
+    "address": {
+      "street": "Anna Salai",
+      "suite": "Suite 302",
+      "city": "Chennai",
+      "zipcode": "600002"
+    },
+    "phone": "+91-96006-77891",
+    "website": "meeraraghavan.in",
+    "company": {
+      "name": "Raghavan Tech Systems",
+      "catchPhrase": "Delivering scalable cloud-first experiences",
+      "bs": "optimize distributed software ecosystems"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Siddharth Verma",
+    "username": "sid_verma",
+    "email": "siddharth.verma@example.in",
+    "address": {
+      "street": "Civil Lines",
+      "suite": "Block C - 45",
+      "city": "New Delhi",
+      "zipcode": "110054"
+    },
+    "phone": "+91-98910-44321",
+    "website": "siddharthverma.in",
+    "company": {
+      "name": "Verma Digital Labs",
+      "catchPhrase": "Next-gen analytics for modern businesses",
+      "bs": "empower decision-making with data intelligence"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Priya Menon",
+    "username": "priyam",
+    "email": "priya.menon@example.in",
+    "address": {
+      "street": "Marine Drive",
+      "suite": "Apt. 4D",
+      "city": "Kochi",
+      "zipcode": "682011"
+    },
+    "phone": "+91-97461-12209",
+    "website": "priyamenon.co.in",
+    "company": {
+      "name": "Menon Solutions",
+      "catchPhrase": "High-performance engineering at scale",
+      "bs": "deploy resilient cloud-native applications"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Vikram Deshpande",
+    "username": "vikram_d",
+    "email": "vikram.deshpande@example.in",
+    "address": {
+      "street": "JM Road",
+      "suite": "Office 27",
+      "city": "Pune",
+      "zipcode": "411004"
+    },
+    "phone": "+91-88791-33445",
+    "website": "vikramdeshpande.in",
+    "company": {
+      "name": "Deshpande & Co.",
+      "catchPhrase": "User-first digital product engineering",
+      "bs": "build secure and scalable fintech systems"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Anjali Gupta",
+    "username": "anjali_g",
+    "email": "anjali.gupta@example.in",
+    "address": {
+      "street": "Park Street",
+      "suite": "Flat 508",
+      "city": "Kolkata",
+      "zipcode": "700016"
+    },
+    "phone": "+91-98302-55644",
+    "website": "anjaligupta.in",
+    "company": {
+      "name": "Gupta CloudWorks",
+      "catchPhrase": "Unified cloud security for enterprises",
+      "bs": "strengthen cyber resilience with automation"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Rohan Nair",
+    "username": "rohan.nair",
+    "email": "rohan.nair@example.in",
+    "address": {
+      "street": "Baner Road",
+      "suite": "Suite 103",
+      "city": "Pune",
+      "zipcode": "411045"
+    },
+    "phone": "+91-87934-66123",
+    "website": "rohann.in",
+    "company": {
+      "name": "Nair Technologies",
+      "catchPhrase": "Reimagining digital transformation",
+      "bs": "streamline business operations using AI"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nisha Iyer",
+    "username": "nishaiyer",
+    "email": "nisha.iyer@example.in",
+    "address": {
+      "street": "Lokhandwala Complex",
+      "suite": "Tower 5, Flat 1102",
+      "city": "Mumbai",
+      "zipcode": "400053"
+    },
+    "phone": "+91-90290-77114",
+    "website": "nishaiyer.in",
+    "company": {
+      "name": "Iyer Creative Labs",
+      "catchPhrase": "Human-centered design for digital products",
+      "bs": "elevate user experience through research-driven design"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Arjun Patel",
+    "username": "arjun_p",
+    "email": "arjun.patel@example.in",
+    "address": {
+      "street": "Ashram Road",
+      "suite": "Suite 701",
+      "city": "Ahmedabad",
+      "zipcode": "380009"
+    },
+    "phone": "+91-98795-44882",
+    "website": "arjunpatel.co.in",
+    "company": {
+      "name": "Patel Enterprise Solutions",
+      "catchPhrase": "Context-aware automation for enterprises",
+      "bs": "enable real-time insights for manufacturing"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Divya Kulkarni",
+    "username": "divya_k",
+    "email": "divya.kulkarni@example.in",
+    "address": {
+      "street": "MG Road",
+      "suite": "Unit 802",
+      "city": "Hyderabad",
+      "zipcode": "500001"
+    },
+    "phone": "+91-91230-66721",
+    "website": "divyakulkarni.in",
+    "company": {
+      "name": "Kulkarni Digital Services",
+      "catchPhrase": "Empowering businesses with automation tools",
+      "bs": "accelerate digital adoption in enterprises"
+    }
+  }
+]
